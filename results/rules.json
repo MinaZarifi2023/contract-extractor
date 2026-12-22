@@ -1,0 +1,418 @@
+{
+  "method": "rules",
+  "contracts": 25,
+  "seconds_per_contract": 0.0,
+  "rejected_values": 0,
+  "without_validation": {
+    "document_name": {
+      "precision": 0.85,
+      "recall": 0.44
+    },
+    "parties": {
+      "precision": 0.76,
+      "recall": 0.47
+    },
+    "agreement_date": {
+      "precision": 0.83,
+      "recall": 0.79
+    },
+    "term": {
+      "precision": 0.29,
+      "recall": 0.2
+    },
+    "governing_law": {
+      "precision": 1.0,
+      "recall": 0.67
+    }
+  },
+  "with_validation": {
+    "document_name": {
+      "precision": 0.85,
+      "recall": 0.44
+    },
+    "parties": {
+      "precision": 0.76,
+      "recall": 0.47
+    },
+    "agreement_date": {
+      "precision": 0.83,
+      "recall": 0.79
+    },
+    "term": {
+      "precision": 0.29,
+      "recall": 0.2
+    },
+    "governing_law": {
+      "precision": 1.0,
+      "recall": 0.67
+    }
+  },
+  "details": [
+    {
+      "title": "ADAMSGOLFINC_03_21_2005-EX-10.17-ENDORSEMENT AGREEMENT",
+      "result": {
+        "document_name": "ENDORSEMENT AGREEMENT",
+        "parties": [
+          "ADAMS GOLF, LTD."
+        ],
+        "agreement_date": "January 13, 2005",
+        "term": "TERM OF CONTRACT\n\nThe Term of this Agreement shall be for a period of [* ****] years and [*****] months commencing the 1st day of September 2004 and terminating the [*****] day of [*****].",
+        "governing_law": "APPLICABLE LAW\n\nThis Agreement shall be governed and construed according to the laws of the State of Kansas."
+      },
+      "problems": []
+    },
+    {
+      "title": "ThriventVariableInsuranceAccountB_20190701_N-6_EX-99.D(IV)_11720968_EX-99.D(IV)_Endorsement Agreement",
+      "result": {
+        "document_name": null,
+        "parties": [
+          "Thrivent Life Insurance Company",
+          "Lutheran Brotherhood Variable Insurance Products Company"
+        ],
+        "agreement_date": "July 1, 2019",
+        "term": null,
+        "governing_law": null
+      },
+      "problems": []
+    },
+    {
+      "title": "BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT",
+      "result": {
+        "document_name": null,
+        "parties": [
+          "JVLS, LLC"
+        ],
+        "agreement_date": "March 1, 2020",
+        "term": null,
+        "governing_law": null
+      },
+      "problems": []
+    },
+    {
+      "title": "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement",
+      "result": {
+        "document_name": null,
+        "parties": [
+          "Vayyar Imaging Ltd.",
+          "Inde Living Holdings, Inc."
+        ],
+        "agreement_date": "31 day of July 2019",
+        "term": "The following capitalized terms shall have the following meanings: \"Customer\" means a third party who purchases the Products from Reseller within the Territory, for its internal use only (including for the personal use of its End Users), such as nursing homes. \"End User\" means a third party who is a customer of Customer or is otherwise related to a customer of Customer, and who purchases and/or uses the Products within the Territory, for its personal use only. \"End User  Agreement\"  means  Supp l i e r ' s  s t andard  l i cense  ag reement s ,  wh ich  a re  ava i l ab le  a t https://walabot.com/walabot-home, which governs each End User's right to use the Product, as amended by Supplier in its sole discretion from time to time. \"MOQ\" means the minimum order quantity of Product units during the Initial Term, as set forth in Schedule 1. ***. \"Order\" means a written purchase order for Products to be purchased by the Reseller. \"Products\" means the products listed in Schedule 1. \"Software\" means Supplier's proprietary software components, included as part of the Products, including all improvements, corrections, updates, upgrades and any related documentation and derivatives thereof. \"Territory\" means the countries and/or territories listed in Schedule 1.",
+        "governing_law": "This Agreement shall be governed by the laws of the State of New York and all disputes and controversies arising out of or in connection with the Agreement shall be brought exclusively before the competent courts in New York County, New York; provided however that judgment shall be enforceable in any country and that nothing in this Section shall prevent or restrict either Party from seeking interim relief in any competent jurisdiction as it may deem fit."
+      },
+      "problems": []
+    },
+    {
+      "title": "CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement",
+      "result": {
+        "document_name": null,
+        "parties": [
+          "Chase Bank USA, N.A.",
+          "CREDITCARDS.COM, INC."
+        ],
+        "agreement_date": "April 6, 2007",
+        "term": "Chase reserves, in its sole discretion, with or without reason, the right to accept or reject your registration into the Chase Affiliate Program, including but not limited to a determination that your site is unsuitable for or incompatible with the Affiliate Program based on the following criteria (collectively \"Restricted Content\"):   • Incorporates images or content that is any way unlawful, offensive, profane, harmful, threatening, defamatory, obscene, harassing or racially, ethically or otherwise objectionable   • Promote illegal activities, including gambling   • Promotes or depicts sexually explicit, obscene or pornographic images   • Promotes or depicts violence or hate speech   • Promotes discrimination based on race, sex, religion, nationality, disability, sexual orientation or age\n\nSource: CREDITCARDS.COM, INC., S-1, 8/10/2007\n\n\n\n\n\n  • Incorporates any materials which infringe or assist others to infringe on any copyright, trademark or other intellectual property rights   • Contains or promotes politically sensitive or controversial issues   Chase also reserves the right to terminate this Agreement in the event that any Restricted Content is incorporated on Affiliate's site after acceptance of your registration form and the commencement of the term of this Agreement.",
+        "governing_law": null
+      },
+      "problems": []
+    },
+    {
+      "title": "WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT",
+      "result": {
+        "document_name": "SERVICE AGREEMENT",
+        "parties": [
+          "Group Company",
+          "Board of WPP plc"
+        ],
+        "agreement_date": "1 OCTOBER 2019",
+        "term": null,
+        "governing_law": "GENERAL 22.1 This Agreement is governed by and construed in accordance with English law, save where provided otherwise herein."
+      },
+      "problems": []
+    },
+    {
+      "title": "ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement",
+      "result": {
+        "document_name": null,
+        "parties": [
+          "IMPERIAL GARDEN & RESORT, INC.",
+          "The HUANG JIA Country CLUB and Recreation Inc."
+        ],
+        "agreement_date": "October 29, 2015",
+        "term": null,
+        "governing_law": null
+      },
+      "problems": []
+    },
+    {
+      "title": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT",
+      "result": {
+        "document_name": null,
+        "parties": [
+          "TELCOSTAR PTE, LTD.",
+          "Singapore and Ability Computer & Software Industries Ltd"
+        ],
+        "agreement_date": "October 1, 2019",
+        "term": "(f) Provider shall at all times during the term of this Agreement maintain, or cause to be maintained, the computer software and computer hardware that is used in connection with the Services with substantially the same degree of care, skill and diligence with which Provider maintains, or causes to be maintained, as of the Effective Date, such computer software and computer hardware for itself, consistent with past practices, as of the Effective Date, including without limitation, with respect to type, quality and timeliness of such maintenance.",
+        "governing_law": "This Agreement and any claim, controversy or dispute arising out of or related to this Agreement, any of the transactions contemplated hereby and/or the interpretation and enforcement of the rights and duties of the Parties, whether arising in contract, tort, equity or otherwise, shall be governed by and construed in accordance with the domestic laws of the State of Israel (including in respect of the statute of limitations or other limitations period applicable to any such claim, controversy or dispute), without giving effect to any choice or conflict of law provision or rule (whether of the State of Israel or any other jurisdiction) that would cause the application of the laws of any jurisdiction other than the State of Israel."
+      },
+      "problems": []
+    },
+    {
+      "title": "NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT",
+      "result": {
+        "document_name": null,
+        "parties": [
+          "JOHNSON MATTHEY CATALOG COMPANY, INC.",
+          "Nanophase Technologies Corporation"
+        ],
+        "agreement_date": "October 24, 2005",
+        "term": "ALFA AESAR agrees that, so long as NTC provides ALFA AESAR with Products for ALFA AESAR' S marketing, sale and distribution of Research Quantities of the Products within the Territory, ALFA AESAR shall purchase all its requirements of the Products (including nanomaterials with physical or chemical properties substantially the same as the Products) exclusively from NTC during the term of this Agreement, ALFA AESAR shall:   i) buy the Products in quantities listed in Schedule A and repackage into the research sample quantities as it deems reasonable and appropriate for distribution and sale on a worldwide basis at such resale prices it shall determine from time to time, provided that any such repackaging shall comply with applicable safety laws and regulations;   ii) attempt to keep reasonably sufficient stocks of the Products to meet customer orders and to store such stocks in such conditions as NTC may recommend from time to time to prevent deterioration or damage.",
+        "governing_law": "This Agreement shall be governed by and interpreted under and in accordance with the laws of the State of Delaware without regard to principles of conflicts of laws."
+      },
+      "problems": []
+    },
+    {
+      "title": "SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT",
+      "result": {
+        "document_name": "RESTATED   NET INVESTMENT INCOME MAINTENANCE AGREEMENT   SECURIAN FUNDS TRUST",
+        "parties": [
+          "Advantus Capital Management, Inc.",
+          "Securian Financial Services, Inc.",
+          "Board of Directors of Advantus Series Fund, Inc.",
+          "Investment Company"
+        ],
+        "agreement_date": "May 1, 2012",
+        "term": "This Agreement shall continue in effect for a period of one year from the date of its execution and from year to year thereafter provided such  continuance is specifically approved by a majority of the trustees of the Trust who (i) are not \"interested persons\" of the Trust or any other party  to this Agreement, as defined in the 1940 Act, and (ii) have no direct or indirect financial interest in the operation of this Agreement (\"Non- Interested Trustees\").",
+        "governing_law": null
+      },
+      "problems": []
+    },
+    {
+      "title": "AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT",
+      "result": {
+        "document_name": null,
+        "parties": [
+          "Mutual Insurance Corporation",
+          "Stratton, Cheeseman & Walsh-Nevada, Inc."
+        ],
+        "agreement_date": null,
+        "term": null,
+        "governing_law": null
+      },
+      "problems": []
+    },
+    {
+      "title": "BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement",
+      "result": {
+        "document_name": "Miltenyi Biotec-Bellicum Supply Agreement (Execution Copy March 27, 2019)",
+        "parties": [
+          "Miltenyi Biotec GmbH",
+          "Bellicum Pharmaceuticals, Inc."
+        ],
+        "agreement_date": "March 27, 2019",
+        "term": "For the purposes of this Agreement, unless the context requires otherwise, the following terms shall have the meanings set forth below:\n\n\"Additional Countries\" shall have the meaning set forth in Section 2.3 of this Agreement.\n\n\"Affiliate\" means, with respect to a Party, any corporation, association, or other entity which, directly or indirectly, controls the Party or is controlled by the Party or is under common control with such Party, where \"control\" means the possession, directly or indirectly, of the power to direct or cause the direction of the affairs or management of a corporation, association, or other entity through the ownership of fifty percent\n\n\n\n\n\nMiltenyi Biotec-Bellicum Supply Agreement (Execution Copy, March 27, 2019)\n\nor more of the voting securities or otherwise, including having the power to elect a majority of the board of directors or other governing body of such corporation, association, or other entity.\n\n\"Agreed Standards\" means all standards, specifications, guidelines and regulations as to quality, safety and performance as are consistently applied by Miltenyi from time to time with respect to the manufacture and quality control of the relevant Miltenyi Product in accordance with Miltenyi's established quality system, standard operating procedures, and quality control procedures, and includes (i) any standard(s) as may be specifically determined to be applicable to the manufacture and quality control of the relevant Miltenyi Product (if any) (for example, with regard to the manufacturing of cell processing reagents or processing aids) by agreement between Miltenyi and any relevant Regulatory Authority/ies and as set forth in Miltenyi's relevant Master Files and/or the Quality Agreement and (ii) any standard(s) as may be expressly agreed between the Parties with respect to a relevant Miltenyi Product from time to time in writing in this Agreement or in an amendment to this Agreement.\n\n\"Agreement\" means this Supply Agreement, including Exhibits A, B, C, D, E, F and G attached hereto and incorporated herein, as amended from time to time in accordance with Section 20.3 hereof.\n\n\"Applicable Laws\" means all supranational, national, state and local laws, rules and regulations and guidelines governing the activities of a Party described in this Agreement within the Territory that are applicable to the manufacture, use, storage, import, export and handling of the Miltenyi Products, including any applicable rules, regulations, guidelines, and other requirements of any Regulatory Authority that may be in effect in the Territory from time to time.\n\n\"Bellicum Product\" means one or more cell-based therapeutic product(s) that are manufactured using one or more Miltenyi Products and that are researched, developed and/or commercialized by or on behalf of Bellicum in the Field, as such products are identified in Modules set forth in Exhibit A to this Agreement, including related development candidate(s) and investigational cell-based therapeutics used under the sponsorship of Bellicum and as further specified in the applicable Module, as such Module may be amended from time to time by written notification of Bellicum to Miltenyi to add or remove product(s) in the Field.\n\n\"Bellicum Program\" means a specific Bellicum program for preclinical, clinical development and/or commercialization relating to one or more Bellicum Products as such program is identified and described in a Module to this Agreement.\n\n\"Business Day\" means any day on which banking institutions in both San Francisco, US, and Bergisch Gladbach, Germany, are open for business.\n\n\"Calendar Quarter\" means each successive period of three consecutive calendar months commencing on January 1, April 1, July 1 and October 1.\n\n\"Calendar Year\" means each successive period of twelve (12) months (each, a \"Calendar Month\") commencing on January 1 and ending on December 31, except that the first Calendar Year shall be that period from and including the Effective Date through December 31 of that same year, and the last Calendar Year shall be that period from and including the last January 1 of the Term through the earlier of the date of expiration or termination of this Agreement.\n\n\"Clinical Grade Product\" means any Miltenyi Product designated as \"Clinical Grade\" in the attached Exhibit B, Column \"Quality Status\".\n\n\"Commercial Phase\" means, on a Bellicum Product-by-Bellicum Product basis, the period of time during the Term of this Agreement following the approval by the FDA or other applicable Regulatory Authorities in the Designated Countries for a particular Bellicum Product, during which period of time Bellicum desires Miltenyi to supply Bellicum, its Subcontractors and/or Licensees with Miltenyi Product(s).",
+        "governing_law": "This Agreement shall be governed in all respects by, and construed and enforced in accordance with, the laws of the State of New York, USA, without regard to the conflict of law provisions thereof or the United Nations Convention on Contracts for the International Sale of Goods; provided, however, that any dispute relating to the scope, validity, enforceability or infringement of any Intellectual Property Right will be governed by, and construed and enforced in accordance with, the substantive laws of the jurisdiction in which such Intellectual Property Right applies."
+      },
+      "problems": []
+    },
+    {
+      "title": "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules",
+      "result": {
+        "document_name": null,
+        "parties": [
+          "Slovakia and Sicap Ltd",
+          "Sicap Ltd"
+        ],
+        "agreement_date": "10 October 2000",
+        "term": null,
+        "governing_law": null
+      },
+      "problems": []
+    },
+    {
+      "title": "MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT",
+      "result": {
+        "document_name": "PROMOTION AGREEMENT",
+        "parties": [
+          "MiddleBrook Pharmaceuticals, Inc.",
+          "DoctorDirectory.com, Inc.",
+          "South Carolina Corporation"
+        ],
+        "agreement_date": "February 3, 2010",
+        "term": "Section 2 — Term\n\nThis Agreement shall commence as of the Effective Date and shall continue in full force and effect for an initial term of  three (3) years from the Promotion Commencement Date, divided into three one-year periods.",
+        "governing_law": "Section 13 — Governing Law / Choice of Forum\n\nThe Parties agree that the venue for any action, injunctive application or dispute determinable by a court of law arising  out of this Agreement and that this Agreement shall be governed by and construed and enforced in accordance with the  laws of the State of North Carolina, without giving effect to choice of law or arbitration provisions, and that the federal  and state courts therein shall have jurisdiction over the subject matter and the Parties."
+      },
+      "problems": []
+    },
+    {
+      "title": "URSCORPNEW_03_17_2014-EX-99-COOPERATION AGREEMENT",
+      "result": {
+        "document_name": "COOPERATION AGREEMENT",
+        "parties": [
+          "JANA Partners LLC",
+          "URS Corporation",
+          "Company. The Company",
+          "Board Nomination and Other Company"
+        ],
+        "agreement_date": "March 13, 2014",
+        "term": null,
+        "governing_law": null
+      },
+      "problems": []
+    },
+    {
+      "title": "NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT",
+      "result": {
+        "document_name": null,
+        "parties": [
+          "NETGEAR, Inc.",
+          "Bay Networks, Inc.",
+          "Distributor NETGEAR, Inc."
+        ],
+        "agreement_date": "March 1, 1996",
+        "term": "During the initial one (1) year term of this Agreement.",
+        "governing_law": "ENTIRE AGREEMENT, GOVERNING LAW\n\nThis Agreement, including its attachment and order acknowledgments under the Agreement, constitutes the entire agreement between Distributor and NETGEAR with respect to the purchase, resale and distribution of the Products and is governed by the laws of the State of California except that body of law dealing with conflicts of law."
+      },
+      "problems": []
+    },
+    {
+      "title": "UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2",
+      "result": {
+        "document_name": "AFFILIATE OFFICE AGREEMENT",
+        "parties": [
+          "FINANCIAL CORPORATION",
+          "FINANCIAL, INC.",
+          "Virginia Corporation",
+          "Payment Data Systems, Inc.",
+          "Nevada Corporation",
+          "Financial, Inc."
+        ],
+        "agreement_date": null,
+        "term": "If during the term of this Agreement for any renewal of this Agreement (the \"Right of First Refusal Period\"), Affiliate shall receive (i) any Bona Fide Offer to purchase the revenue due Affiliate under this Agreement  or  Affiliate's company through an asset purchase or merger (in which case  Network  1  shall be subordinate to the Checkfree first refusal right), or (ii) a Bona Fide Offer to acquire or merge with or into Affiliate (in which case Network  1 shall be subordinate to the Checkfree first refusal right), Affiliate shall  immediately  give written notice (the \"Offer Notice\") to Network 1 of the terms  and  conditions  of the Bona Fide Offer, including without limitation the price.",
+        "governing_law": null
+      },
+      "problems": []
+    },
+    {
+      "title": "ELANDIAINTERNATIONALINC_04_25_2007-EX-10.21-Outsourcing Agreement",
+      "result": {
+        "document_name": "Network Management Outsourcing Agreement",
+        "parties": [
+          "Bank of South Pacific Ltd",
+          "Bank Of South Pacific Ltd",
+          "Datec PNG Ltd",
+          "Bank of South Pacific Limited and Datec PNG LTD."
+        ],
+        "agreement_date": "2   May 2004",
+        "term": "The initial term of the contracted agreement is 5 years from the commencement date.",
+        "governing_law": "18.3 Governing Law\n\nThis agreement will be construed in accordance with the laws of Papua New Guinea and the parties submit to the non-exclusive jurisdiction of the National Court of Papua New Guinea."
+      },
+      "problems": []
+    },
+    {
+      "title": "TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement",
+      "result": {
+        "document_name": "CO-BRANDING AGREEMENT",
+        "parties": [
+          "TOM Online Inc."
+        ],
+        "agreement_date": "22nd day of August 2005",
+        "term": "The Parties (including Online BVI on behalf of the Online Group) agree to maintain records (i) of all information reasonably necessary to verify all calculations to be made under Section 8.3.2, and (ii) supporting, verifying and necessary to demonstrate the calculation and collection of fees and/or revenue, as well as any deductions thereto, and payments made hereunder, including, without limitation, budgets, purchase orders, expense records, invoices, correspondence, banking and financial and other records pertaining to the determination of Gross Revenue, Direct Expenses and Adjusted Net Revenue, during the term of this Agreement and for a period of two (2) years following the expiration or termination hereof.",
+        "governing_law": "This Agreement will be governed by and construed in accordance with the laws of England and Wales, without regard to conflict of laws principles."
+      },
+      "problems": []
+    },
+    {
+      "title": "PLAYAHOTELS_RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun)",
+      "result": {
+        "document_name": "STRATEGIC ALLIANCE AGREEMENT",
+        "parties": [
+          "Hyatt Franchising Latin America, L.L.C."
+        ],
+        "agreement_date": "December 14, 2016",
+        "term": "If any provision of this Agreement shall be determined to be void, illegal, or unenforceable under the law, all other provisions of this Agreement shall continue in full force and effect.",
+        "governing_law": "Except to the extent governed by the Federal Arbitration Act or other federal law, this Agreement and all claims arising from the relationship between Hyatt (and/or any of its Affiliates) and Playa (and/or any of its Affiliates) under this Agreement will be governed by the laws of the State of Illinois (U.S.A.), without regard to its conflict of laws rules, except that any Illinois law or any other law regulating the offer or sale of franchises, business opportunities, or similar interests, or governing the relationship between a franchisor and a franchisee or any similar relationship, will not apply unless its jurisdictional requirements are met independently without reference to this Section 4."
+      },
+      "problems": []
+    },
+    {
+      "title": "WARNINGMANAGEMENTSERVICESINC_12_10_1999-EX-10-ENDORSEMENT AGREEMENT",
+      "result": {
+        "document_name": "ENDORSEMENT AGREEMENT",
+        "parties": [
+          "FAMOUS FIXINS, INC.",
+          "PEY DIRT, INC.",
+          "WHEREAS, Company",
+          "Products of Company"
+        ],
+        "agreement_date": "May 31, 1999",
+        "term": null,
+        "governing_law": "This Agreement shall be governed and construed according to the law of Tennessee."
+      },
+      "problems": []
+    },
+    {
+      "title": "QBIOMEDINC_04_08_2020-EX-99.1-JOINT FILING AGREEMENT",
+      "result": {
+        "document_name": null,
+        "parties": [
+          "Q Biomed, Inc.",
+          "YA II PN, Ltd.",
+          "Troy J. Rillo, Esq. Chief Compliance Officer Yorkville Advisors Global, LP",
+          "Yorkville Advisors Global, LLC",
+          "Troy J. Rillo, Esq. Chief Compliance Officer Yorkville Advisors Global II, LLC",
+          "YAII GP, LP"
+        ],
+        "agreement_date": "4/8/2020",
+        "term": null,
+        "governing_law": null
+      },
+      "problems": []
+    },
+    {
+      "title": "MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT",
+      "result": {
+        "document_name": "This Agreement sets out the terms and conditions that govern the Joint Venture.",
+        "parties": [
+          "MJ Syndicated, Inc.",
+          "Florida Corporation",
+          "SIMPLY HERBALS, Nervanah Herbal Medicine Company"
+        ],
+        "agreement_date": "27th day of November 2018",
+        "term": null,
+        "governing_law": null
+      },
+      "problems": []
+    },
+    {
+      "title": "THERAVANCEBIOPHARMA,INC_05_08_2020-EX-10.2-SERVICE AGREEMENT",
+      "result": {
+        "document_name": "SERVICE AGREEMENT",
+        "parties": [
+          "Group Company"
+        ],
+        "agreement_date": "1 April, 2020",
+        "term": null,
+        "governing_law": "24.11 This Agreement and any dispute or claim arising out of or in connection with it or its subject matter or formation (including non-contractual disputes or claims) shall be governed by and construed in accordance with the law of England."
+      },
+      "problems": []
+    },
+    {
+      "title": "ExactSciencesCorp_20180822_8-K_EX-10.1_11331629_EX-10.1_Promotion Agreement",
+      "result": {
+        "document_name": null,
+        "parties": [
+          "PROMOTION AGREEMENT BY AND BETWEEN EXACT SCIENCES CORPORATION",
+          "AND PFIZER INC.",
+          "EXACT SCIENCES CORP",
+          "Pfizer Inc."
+        ],
+        "agreement_date": "August 21, 2018",
+        "term": "(c) Exact hereby covenants that neither Exact nor its Affiliates shall sue Pfizer and its Affiliates under any Exact Patent Rights solely with respect to any activities carried out by Pfizer or its Affiliates under, and to the extent in compliance with, this Agreement, including its and their activities to Promote and Detail the Product in the Co-Promote Field in the Territory during the Term of this Agreement and in compliance with this Agreement.",
+        "governing_law": "This Agreement shall be governed by and interpreted in accordance with the substantive laws of the State of New York, without regard to conflict of law principles thereof."
+      },
+      "problems": []
+    }
+  ]
+}

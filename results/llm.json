@@ -1,0 +1,451 @@
+{
+  "method": "llm",
+  "contracts": 25,
+  "seconds_per_contract": 38.57,
+  "rejected_values": 22,
+  "without_validation": {
+    "document_name": {
+      "precision": 0.8,
+      "recall": 0.8
+    },
+    "parties": {
+      "precision": 0.9,
+      "recall": 0.64
+    },
+    "agreement_date": {
+      "precision": 0.86,
+      "recall": 0.79
+    },
+    "term": {
+      "precision": 0.42,
+      "recall": 0.5
+    },
+    "governing_law": {
+      "precision": 0.65,
+      "recall": 0.71
+    }
+  },
+  "with_validation": {
+    "document_name": {
+      "precision": 0.83,
+      "recall": 0.8
+    },
+    "parties": {
+      "precision": 0.92,
+      "recall": 0.6
+    },
+    "agreement_date": {
+      "precision": 0.86,
+      "recall": 0.79
+    },
+    "term": {
+      "precision": 0.57,
+      "recall": 0.4
+    },
+    "governing_law": {
+      "precision": 0.76,
+      "recall": 0.62
+    }
+  },
+  "details": [
+    {
+      "title": "ADAMSGOLFINC_03_21_2005-EX-10.17-ENDORSEMENT AGREEMENT",
+      "result": {
+        "document_name": "ENDORSEMENT AGREEMENT",
+        "parties": [
+          "ADAMS GOLF, LTD"
+        ],
+        "agreement_date": "January 13, 2005",
+        "term": "The Term of this Agreement shall be for a period of [* ****] years and [*****] months commencing the 1st day of September 2004 and terminating the [*****] day of [*****].",
+        "governing_law": "This Agreement shall be governed and construed according to the laws of the State of Kansas."
+      },
+      "problems": [
+        "parties: not found in the document: 'TOM WATSON (CONSULTANT)'"
+      ]
+    },
+    {
+      "title": "ThriventVariableInsuranceAccountB_20190701_N-6_EX-99.D(IV)_11720968_EX-99.D(IV)_Endorsement Agreement",
+      "result": {
+        "document_name": "ENDORSEMENT",
+        "parties": [
+          "Thrivent Life Insurance Company",
+          "Thrivent Financial for Lutherans"
+        ],
+        "agreement_date": "July 1, 2019",
+        "term": null,
+        "governing_law": null
+      },
+      "problems": [
+        "term: not found in the document: 'The term of this contract is until the last day of the calendar year following t'",
+        "governing_law: not found in the document: 'The laws of the State of Wisconsin govern this contract.'"
+      ]
+    },
+    {
+      "title": "BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT",
+      "result": {
+        "document_name": "JOINT VENTURE AGREEMENT",
+        "parties": [
+          "BorrowMoney.com, inc",
+          "JVLS, LLC dba Vaccines 2Go"
+        ],
+        "agreement_date": "this 20th day of Friday, March 2020",
+        "term": null,
+        "governing_law": "the laws of the State of Florida"
+      },
+      "problems": [
+        "term: not found in the document: 'the duration of this Venture will begin on March 1, 2020 and continue in full fo'"
+      ]
+    },
+    {
+      "title": "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement",
+      "result": {
+        "document_name": "WALABOT-HOME RESELLER AGREEMENT",
+        "parties": [
+          "Vayyar Imaging Ltd.",
+          "Inde Living Holdings, Inc."
+        ],
+        "agreement_date": "31 day of July 2019",
+        "term": "This Agreement shall become effective on the Effective Date and shall remain in effect for an initial period of 1 year (\"Initial Term\"), thereafter this Agreement shall automatically be renewed for successive 1-year terms (each a \"Renewal Term\", and together with the Initial Term, the \"Term\"). Following the Initial Term, either Party may terminate this Agreement without cause upon written notice to the other Party of at least 3 months.",
+        "governing_law": "This Agreement shall be governed by the laws of the State of New York and all disputes and controversies arising out of or in connection with the Agreement shall be brought exclusively before the competent courts in New York County, New York; provided however that judgment shall be enforceable in any country and that nothing in this Section shall prevent or restrict either Party from seeking interim relief in any competent jurisdiction as it may deem fit."
+      },
+      "problems": []
+    },
+    {
+      "title": "CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement",
+      "result": {
+        "document_name": "CHASE AFFILIATE AGREEMENT",
+        "parties": [
+          "CHASE BANK USA, N.A. (Chase)",
+          "Affiliate"
+        ],
+        "agreement_date": null,
+        "term": "The term of this Agreement will commence on the date that the Affiliate Registration Form is approved by Chase and will end when terminated by either party.",
+        "governing_law": "This Agreement will be governed in all respects by the laws of the State of Delaware, including its conflict with law provisions."
+      },
+      "problems": []
+    },
+    {
+      "title": "WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT",
+      "result": {
+        "document_name": "SERVICE AGREEMENT",
+        "parties": [
+          "WPP 2005 LIMITED",
+          "JOHN ROGERS"
+        ],
+        "agreement_date": "1 October 2019",
+        "term": "The Appointment will begin on 27 January 2020 or such other date as the parties shall agree and when the Executive is not subject to any restrictions to prevent the commencement of his employment with the Company. There is no period of previous employment with the Company.",
+        "governing_law": "This Agreement is governed by and construed in accordance with English law, save where provided otherwise herein."
+      },
+      "problems": []
+    },
+    {
+      "title": "ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement",
+      "result": {
+        "document_name": "Exhibit 10.13 Outsourcing Contract on Development of Miaoli Royal Resort Hotel",
+        "parties": [
+          "HUANG JIA Country CLUB and Recreation Inc.",
+          "Chang Chen-Bin Architects Office"
+        ],
+        "agreement_date": "October 29, 2015",
+        "term": null,
+        "governing_law": null
+      },
+      "problems": [
+        "term: not found in the document: 'The Contract shall be made in duplicate and Party A and Party B shall hold a cop'",
+        "governing_law: not found in the document: 'The Contract shall be governed by the laws of the Republic of China (Taiwan).'"
+      ]
+    },
+    {
+      "title": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT",
+      "result": {
+        "document_name": "SERVICES AGREEMENT",
+        "parties": [
+          "TELCOSTAR PTE, LTD.",
+          "Ability Computer & Software Industries Ltd"
+        ],
+        "agreement_date": "October 1, 2019",
+        "term": null,
+        "governing_law": null
+      },
+      "problems": [
+        "term: not found in the document: \"this Agreement is made effective as of November 1, 2019 (the 'Effective Date')\"",
+        "governing_law: not found in the document: 'This Agreement and any claim, controversy or dispute arising out of or related t'",
+        "parties: not found in the document: '[ * * * ]'"
+      ]
+    },
+    {
+      "title": "NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT",
+      "result": {
+        "document_name": "DISTRIBUTOR AGREEMENT",
+        "parties": [
+          "JOHNSON MATTHEY CATALOG COMPANY, INC., a Delaware corporation, d/b/a ALFA AESAR",
+          "Nanophase Technologies Corporation"
+        ],
+        "agreement_date": "October 24, 2005",
+        "term": null,
+        "governing_law": "This Agreement shall be governed by and interpreted under and in accordance with the laws of the State of Delaware without regard to principles of conflicts of laws."
+      },
+      "problems": [
+        "term: not found in the document: 'This Agreement, dated as of October 24, 2005, is between JOHNSON MATTHEY CATALOG'"
+      ]
+    },
+    {
+      "title": "SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT",
+      "result": {
+        "document_name": "RESTATED NET INVESTMENT INCOME MAINTENANCE AGREEMENT SECURIAN FUNDS TRUST RESTATED NET INVESTMENT INCOME MAINTENANCE AGREEMENT",
+        "parties": [
+          "Advantus Capital Management, Inc. (the \"Investment Adviser\")",
+          "Securian Financial Services, Inc. (the \"Underwriter\")",
+          "Securian Funds Trust (the \"Trust\")"
+        ],
+        "agreement_date": "effective as of May 1, 2012",
+        "term": "This Agreement shall continue in effect for a period of one year from the date of its execution and from year to year thereafter provided such continuance is specifically approved by a majority of the trustees of the Trust who (i) are not \"interested persons\" of the Trust or any other party to this Agreement, as defined in the 1940 Act, and (ii) have no direct or indirect financial interest in the operation of this Agreement (\"Non-Interested Trustees\"). This Agreement will terminate upon the termination of the Advisory Agreement except the Investment Adviser's Right of Recovery set forth in section 1.5 herein.",
+        "governing_law": null
+      },
+      "problems": [
+        "governing_law: not found in the document: 'This Agreement shall be governed by and construed in accordance with the laws of'",
+        "parties: not found in the document: 'Securian Funds Trust (the \"Trust\") on behalf of the Trust\\'s Advantus Money Marke'"
+      ]
+    },
+    {
+      "title": "AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT",
+      "result": {
+        "document_name": "MICOA AGENCY AGREEMENT",
+        "parties": [
+          "Mutual Insurance Corporation of America, a Michigan insurance corporation (MICOA)",
+          "Stratton, Cheeseman & Walsh-Nevada, Inc., a Nevada corporation"
+        ],
+        "agreement_date": null,
+        "term": null,
+        "governing_law": "This Agreement shall be interpreted under the laws of the State of Nevada."
+      },
+      "problems": []
+    },
+    {
+      "title": "BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement",
+      "result": {
+        "document_name": "Miltenyi Biotec-Bellicum Supply Agreement (Execution Copy, March 27, 2019)",
+        "parties": [
+          "Miltenyi Biotec GmbH",
+          "Bellicum Pharmaceuticals, Inc."
+        ],
+        "agreement_date": "March 27, 2019",
+        "term": "the last Calendar Year shall be that period from and including the last January 1 of the Term through the earlier of the date of expiration or termination of this Agreement",
+        "governing_law": "This Agreement shall be governed in all respects by, and construed and enforced in accordance with, the laws of the State of New York, USA, without regard to the conflict of law provisions thereof or the United Nations Convention on Contracts for the International Sale of Goods; provided, however, that any dispute relating to the scope, validity, enforceability or infringement of any Intellectual Property Right will be governed by, and construed and enforced in accordance with, the substantive laws of the jurisdiction in which such Intellectual Property Right applies."
+      },
+      "problems": []
+    },
+    {
+      "title": "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules",
+      "result": {
+        "document_name": "Exhibit 4(b)(ii).3 [LOGO] sicap Maintenance and support contract for SICAP(R) modules PPB, VCA and OTA dated 10 October 2000",
+        "parties": [
+          "EuroTel Bratislava a.s.",
+          "Sicap Ltd"
+        ],
+        "agreement_date": "10 October 2000",
+        "term": "This contract replaces in full the Annex 7 'Maintenance and Support for SICAP(R) modules PPB, VCA and OTA and Sun Hardware' which was an integral part of the original Swisscom PURCHASE & LICENSE CONTRACT, made effective on 06 April 1998.",
+        "governing_law": null
+      },
+      "problems": [
+        "governing_law: not found in the document: 'This contract is governed by and construed in accordance with the laws of Switze'"
+      ]
+    },
+    {
+      "title": "MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT",
+      "result": {
+        "document_name": "PROMOTION AGREEMENT",
+        "parties": [
+          "MiddleBrook Pharmaceuticals, Inc.",
+          "DoctorDirectory.com, Inc."
+        ],
+        "agreement_date": "February 3, 2010",
+        "term": "This Agreement shall commence as of the Effective Date and shall continue in full force and effect for an initial term of three (3) years from the Promotion Commencement Date, divided into three one-year periods. Unless terminated in accordance with the provisions of Section 18, this Agreement shall automatically renew for each subsequent one-year term.",
+        "governing_law": "The Parties agree that the venue for any action, injunctive application or dispute determinable by a court of law arising out of this Agreement and that this Agreement shall be governed by and construed and enforced in accordance with the laws of the State of North Carolina, without giving effect to choice of law or arbitration provisions, and that the federal and state courts therein shall have jurisdiction over the subject matter and the Parties."
+      },
+      "problems": []
+    },
+    {
+      "title": "URSCORPNEW_03_17_2014-EX-99-COOPERATION AGREEMENT",
+      "result": {
+        "document_name": "EXHIBIT B COOPERATION AGREEMENT",
+        "parties": [
+          "JANA Partners LLC (JANA)"
+        ],
+        "agreement_date": "March 13, 2014",
+        "term": null,
+        "governing_law": "This Agreement shall be governed in all respects, including validity, interpretation and effect, by the laws of the State of Delaware without giving effect to the choice of law principles of such state."
+      },
+      "problems": [
+        "term: not found in the document: 'This Agreement shall continue until terminated as provided herein.'",
+        "parties: not found in the document: 'URS Corporation (Company)'"
+      ]
+    },
+    {
+      "title": "NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT",
+      "result": {
+        "document_name": "CONFIDENTIAL TREATMENT REQUEST * Portions denoted with an asterisk have been omitted and filed separately with the Securities and Exchange Commission pursuant to a request for confidential treatment. EXHIBIT 10.16 DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR",
+        "parties": [
+          "Ingram Micro, a corporation organized under the laws of the State of California, having a place of business located at 1600 E. St. Andrew Place, Santa Ana, California, USA, ('Distributor')"
+        ],
+        "agreement_date": "March 1, 1996",
+        "term": "1 Year",
+        "governing_law": "the laws of the State of California"
+      },
+      "problems": [
+        "parties: not found in the document: 'NETGEAR, Inc., a wholly owned subsidiary of Bay Networks, Inc., organized under '"
+      ]
+    },
+    {
+      "title": "UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2",
+      "result": {
+        "document_name": "NETWORK 1 FINANCIAL CORPORATION AFFILIATE OFFICE AGREEMENT",
+        "parties": [
+          "NETWORK 1 FINANCIAL, INC.",
+          "Payment Data Systems, Inc."
+        ],
+        "agreement_date": null,
+        "term": null,
+        "governing_law": "All disputes or claims hereunder shall be resolved by arbitration in McLean, Virginia, pursuant to the rules of the American Arbitration Association."
+      },
+      "problems": [
+        "term: not found in the document: 'This Agreement is entered into by and between NETWORK 1 FINANCIAL, INC. and Paym'"
+      ]
+    },
+    {
+      "title": "ELANDIAINTERNATIONALINC_04_25_2007-EX-10.21-Outsourcing Agreement",
+      "result": {
+        "document_name": "Network Management Outsourcing Agreement",
+        "parties": [
+          "Bank of South Pacific Ltd",
+          "Datec PNG Ltd"
+        ],
+        "agreement_date": "May 2004",
+        "term": "The initial term of the contracted agreement is 5 years from the commencement date. The BSP then have the option to renew the agreement for another 5 years subject to any restructuring of the agreement as required by the parties.",
+        "governing_law": "This agreement will be construed in accordance with the laws of Papua New Guinea and the parties submit to the non-exclusive jurisdiction of the National Court of Papua New Guinea."
+      },
+      "problems": []
+    },
+    {
+      "title": "TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement",
+      "result": {
+        "document_name": null,
+        "parties": [
+          "Skype Communications, S.A.",
+          "Skype Technologies, S.A.",
+          "TOM Online (BVI) Limited",
+          "TOM Online Inc.",
+          "Tel-Online Limited"
+        ],
+        "agreement_date": "22nd day of August 2005",
+        "term": "the term of this Agreement shall continue for a period of five years following the initial date of execution of the Memorandum, unless terminated earlier pursuant to Section 6.2 or Section 2.8",
+        "governing_law": "the laws of the PRC, the United States, European Union, or any other state, country or jurisdiction"
+      },
+      "problems": [
+        "document_name: not found in the document: 'Skype Communications, S.A. v. Skype Technologies, S.A. et al. Co-Branding Agreem'"
+      ]
+    },
+    {
+      "title": "PLAYAHOTELS_RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun)",
+      "result": {
+        "document_name": "STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun)",
+        "parties": [
+          "Hyatt Franchising Latin America, L.L.C.",
+          "Playa Hotels & Resorts, B.V."
+        ],
+        "agreement_date": "December 14, 2016",
+        "term": null,
+        "governing_law": null
+      },
+      "problems": [
+        "term: not found in the document: \"This Agreement is made and entered into as of December 14, 2016 (the 'Effective \"",
+        "governing_law: not found in the document: 'All matters relating to arbitration will be governed by the Federal Arbitration '"
+      ]
+    },
+    {
+      "title": "WARNINGMANAGEMENTSERVICESINC_12_10_1999-EX-10-ENDORSEMENT AGREEMENT",
+      "result": {
+        "document_name": "ENDORSEMENT AGREEMENT",
+        "parties": [
+          "FAMOUS FIXINS, INC.",
+          "PEY DIRT, INC."
+        ],
+        "agreement_date": "May 31, 1999",
+        "term": null,
+        "governing_law": "the law of Tennessee"
+      },
+      "problems": [
+        "term: not found in the document: 'the period of time commencing as of May 31, 1999 and concluding May 31, 2000'"
+      ]
+    },
+    {
+      "title": "QBIOMEDINC_04_08_2020-EX-99.1-JOINT FILING AGREEMENT",
+      "result": {
+        "document_name": "EXHIBIT 99.1 JOINT FILING AGREEMENT",
+        "parties": [
+          "YA II PN, Ltd.",
+          "YA Global Investments II (U.S.), Ltd.",
+          "Yorkville Advisors Global, LP",
+          "Yorkville Advisors Global II, LLC",
+          "YAII GP, LP",
+          "Yorkville Advisors GP, LLC",
+          "D-Beta One EQ, Ltd.",
+          "D-Beta One Blocker EQ, Ltd.",
+          "D-Beta One Growth and Opportunity Fund Offshore, LP",
+          "D-Beta One GP, LLC",
+          "Delta Beta Advisors, LP",
+          "D-Beta One GP, LLC",
+          "Matthew Beckman"
+        ],
+        "agreement_date": "4/8/2020",
+        "term": "This Joint Filing Agreement may be executed in any number of counterparts, all of which taken together shall constitute one and the same instrument.",
+        "governing_law": null
+      },
+      "problems": []
+    },
+    {
+      "title": "MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT",
+      "result": {
+        "document_name": "JOINT VENTURE AGREEMENT",
+        "parties": [
+          "MJ Syndicated, Inc.",
+          "SIMPLY HERBALS, Nervanah Herbal Medicine Company"
+        ],
+        "agreement_date": "27th day of November 2018",
+        "term": "the Joint Venture is a fixed term Joint Venture beginning November 27, 2018 and ending November 30th, 2019 or as otherwise provided in this Agreement",
+        "governing_law": null
+      },
+      "problems": []
+    },
+    {
+      "title": "THERAVANCEBIOPHARMA,INC_05_08_2020-EX-10.2-SERVICE AGREEMENT",
+      "result": {
+        "document_name": "Exhibit 10.2 STRICTLY PRIVATE AND CONFIDENTIAL 1 April, 2020 THERAVANCE BIOPHARMA UK LIMITED and BRETT HAUMANN SERVICE AGREEMENT",
+        "parties": [
+          "Theravance Biopharma UK Limited",
+          "Brett Haumann"
+        ],
+        "agreement_date": "1 April, 2020",
+        "term": null,
+        "governing_law": "This Agreement and any dispute or claim arising out of or in connection with it or its subject matter or formation (including non-contractual disputes or claims) shall be governed by and construed in accordance with the law of England."
+      },
+      "problems": [
+        "term: not found in the document: 'the full sentence that says how long the contract lasts or when it ends'"
+      ]
+    },
+    {
+      "title": "ExactSciencesCorp_20180822_8-K_EX-10.1_11331629_EX-10.1_Promotion Agreement",
+      "result": {
+        "document_name": "COLOGUARD® PROMOTION AGREEMENT",
+        "parties": [
+          "Pfizer Inc.",
+          "Exact Sciences Corporation"
+        ],
+        "agreement_date": "August 21, 2018",
+        "term": "This Agreement shall be governed by and interpreted in accordance with the substantive laws of the State of New York, without regard to conflict of law principles thereof.",
+        "governing_law": "This Agreement shall be governed by and interpreted in accordance with the substantive laws of the State of New York, without regard to conflict of law principles thereof."
+      },
+      "problems": []
+    }
+  ]
+}

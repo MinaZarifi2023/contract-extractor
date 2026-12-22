@@ -1,0 +1,7 @@
+openai
+pydantic
+python-dateutil
+pypdfium2
+pytesseract
+pillow
+pytest
